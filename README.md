@@ -1,4 +1,4 @@
-﻿# 보행 불편요소 설명 VLM
+# 보행 불편요소 설명 VLM
 
 ## 프로젝트 목표
 인도보행 사진에서 장애물과 노면 상태를 살펴보고, 사진에 보이는 근거를 바탕으로 보행에 불편을 줄 수 있는 요소를 설명하는 비전언어모델 프로젝트입니다.
@@ -28,3 +28,10 @@
 
 ## 프로젝트 제목
 보행 불편요소 설명 VLM
+## 개발 환경과 자동 검사
+
+Python 3.12를 기준으로 `python -m pip install -r requirements-dev.txt`를 실행한 뒤 VS Code에서 Python 커널을 선택합니다.
+
+`python scripts/check_project.py`로 노트북·CSV 구조를 검사합니다. PR과 main push에서 같은 CI가 실행됩니다.
+
+GitHub 작업 흐름, Codex 자동 리뷰 활성화, 향후 사진 업로드 웹앱 배포 계획은 [안내 문서](docs/github-workflow.md)에 정리했습니다.
