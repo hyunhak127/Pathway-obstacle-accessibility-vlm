@@ -4,10 +4,12 @@ This repository contains a Korean notebook project that explains pedestrian acce
 
 ## Development
 
+- Use Python 3.14 for local development and CI.
 - Keep notebooks, CSV templates and documentation in the repository root.
 - Install local dependencies with `python -m pip install -r requirements-dev.txt`.
 - Before submitting a change, run `python scripts/check_project.py`.
 - Store AI Hub archives, source images and model weights locally. Document their source and acquisition steps instead of committing them.
+- Do not merge a PR while its CI is failing or pending. Fix failures and verify the latest head commit's checks before merging.
 
 ## Code Review Rules
 
