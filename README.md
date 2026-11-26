@@ -30,7 +30,7 @@
 보행 불편요소 설명 VLM
 ## 개발 환경과 자동 검사
 
-Python 3.12를 기준으로 `python -m pip install -r requirements-dev.txt`를 실행한 뒤 VS Code에서 Python 커널을 선택합니다.
+Python 3.14를 기준으로 `python -m pip install -r requirements-dev.txt`를 실행한 뒤 VS Code에서 프로젝트의 `.venv` Python 커널을 선택합니다. 저장소의 `.python-version`과 CI도 3.14를 사용합니다.
 
 `python scripts/check_project.py`로 노트북·CSV 구조를 검사합니다. PR과 main push에서 같은 CI가 실행됩니다.
 
