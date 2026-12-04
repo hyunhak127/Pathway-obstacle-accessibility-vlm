@@ -1,4 +1,4 @@
-"""실제 복원 파일의 누락 환경 재구성과 기존 파일 보존을 GPU 없이 검증합니다."""
+"""로컬 복원 ZIP의 환경 재구성과 기존 파일 보존을 GPU 없이 검증합니다."""
 from pathlib import Path
 import hashlib
 import json

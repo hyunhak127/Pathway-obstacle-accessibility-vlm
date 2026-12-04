@@ -1,4 +1,4 @@
-"""GPU 없이 실패 원인이 셀 출력과 로그에 보존되는지 검증합니다."""
+"""비공개 사진과 GPU 없이 실패 원인이 출력과 로그에 보존되는지 검증합니다."""
 from __future__ import annotations
 
 import contextlib

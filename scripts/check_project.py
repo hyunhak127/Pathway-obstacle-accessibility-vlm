@@ -62,7 +62,12 @@ def main() -> int:
         except (OSError, UnicodeError, csv.Error) as exc:
             errors.append(f"{filename}: {exc}")
 
-    for path in sorted((ROOT / "src").rglob("*.py")) + sorted((ROOT / "scripts").glob("*.py")):
+    python_files = sorted(
+        path
+        for folder in ("src", "scripts", "tests")
+        for path in (ROOT / folder).rglob("*.py")
+    )
+    for path in python_files:
         try:
             ast.parse(path.read_text(encoding="utf-8-sig"), filename=str(path))
         except (OSError, UnicodeError, SyntaxError) as exc:

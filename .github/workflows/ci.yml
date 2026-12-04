@@ -35,8 +35,8 @@ jobs:
       - name: Check notebooks and labeling CSVs
         run: python scripts/check_project.py
       - name: Check evaluation split validation
-        run: python scripts/test_three_field_task.py
+        run: python tests/test_three_field_task.py
       - name: Check Colab failure logging
-        run: python scripts/test_colab_runner.py
+        run: python tests/test_colab_runner.py
       - name: Check patch whitespace
         run: git show --format= --check HEAD

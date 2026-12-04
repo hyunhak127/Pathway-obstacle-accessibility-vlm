@@ -10,7 +10,12 @@ AI Hub 파일이나 GPU가 필요 없으며 모델 추론·학습 정확도를 �
 ```bash
 python -m pip install -r requirements-dev.txt
 python scripts/check_project.py
+python tests/test_three_field_task.py
+python tests/test_colab_runner.py
 ```
+
+실행 코드는 `scripts/`, 회귀 검사는 `tests/`, 공통 Colab 도우미는 `src/`에 모았습니다.
+비공개 사진이나 GPU 없이 실행하는 위 검사는 CI에서도 동일하게 수행합니다.
 
 ## Codex 자동 리뷰 활성화
 
