@@ -1,0 +1,117 @@
+{
+  "version": "three-fields-evaluation-v1",
+  "evaluation_images": 10,
+  "training_source_groups": [
+    "sample_bbox_B027451_027750"
+  ],
+  "evaluation_source_groups": [
+    "sample_polygon_PN000601_000700"
+  ],
+  "scene_review_completed": true,
+  "scene_review_method": "학습 50장과 polygon 후보 99장 연락판 대조 및 선정 10장 원본 육안 확인. 파일명 계열과 보이는 건물·노면·주변 경관으로 그룹을 분리.",
+  "scene_review_limit": "실제 촬영 원본 ID와 GPS는 제공되지 않아 다른 장소임을 외부 정보로 확정하지 않음. 평가 안의 연속 장면은 동일 scene_group으로 묶고 서로 독립인 10개 장소로 해석하지 않음.",
+  "reference_author": "에이전트 육안 검토 초안. AI Hub 전문가의 보행 불편 판정 라벨이 아님. 사용자 최종 검수 필요.",
+  "protocol": "학습 전 고정. 평가 정답은 학습하지 않으며 평가 출력으로 프롬프트·epoch를 선택하지 않음.",
+  "records": [
+    {
+      "image_name": "MP_SEL_PN000604.jpg",
+      "source_member": "polygon/MP_SEL_PN000604.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "상점가_01",
+      "sha256": "665566c69613bf49d8399a41eb270f05973edd04dcb4e6b6a607f5d5b76c3420",
+      "observation": "가로수 밑의 검은 원형 물체와 흰색 기둥이 보도 오른쪽 일부를 차지하고 건물 앞 통로가 이어져 보임",
+      "possible_impact": "기둥과 원형 물체를 피해 지나가야 해 통행 공간이 줄어들 수 있음",
+      "limitation": "남은 통로 폭과 원형 물체의 용도, 옆 차량의 이동 상태는 사진만으로 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000610.jpg",
+      "source_member": "polygon/MP_SEL_PN000610.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "상점가_01",
+      "sha256": "ad1a4f5a4ff0610c8c0013180f44fba625fe8236360f11ce55f5ff9181df14ce",
+      "observation": "흰색 화물차가 사진 왼쪽 횡단보도 일부와 겹쳐 보임",
+      "possible_impact": "촬영 순간에는 차량이 차지한 부분과 횡단하려는 보행자의 동선이 겹칠 수 있음",
+      "limitation": "차량 속도와 신호, 실제 횡단 가능 시점은 한 장의 사진으로 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000613.jpg",
+      "source_member": "polygon/MP_SEL_PN000613.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "주택가_01",
+      "sha256": "4e768d88e58f9bf7add15e7fd00528d9e3593605bb8ef7842917a82d0aa5b14d",
+      "observation": "담장 옆 도로 가장자리에 배수구와 거친 바닥이 보이고 흰색 차량과 사람이 가까이 보임",
+      "possible_impact": "도로 가장자리를 걸을 경우 거친 바닥을 피하거나 차량과 동선을 나눠야 할 수 있음",
+      "limitation": "배수구의 틈 크기와 실제 보행 공간 폭, 차량의 이동 상태는 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000630.jpg",
+      "source_member": "polygon/MP_SEL_PN000630.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "상점가_02",
+      "sha256": "d127b57b16ea65207f83307dc0994cfdac7c636ed73ffae51678af6d1c36c800",
+      "observation": "상점 앞 통로 양쪽에 큰 화분과 상자, 채소 묶음이 놓여 있고 가운데에도 주황색 상자가 보임",
+      "possible_impact": "통로에 놓인 물건들을 피해 이동해야 해 보행에 불편을 줄 수 있음",
+      "limitation": "물건 사이의 실제 간격과 가려진 바닥 상태는 사진만으로 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000639.jpg",
+      "source_member": "polygon/MP_SEL_PN000639.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "이면도로_01",
+      "sha256": "3fea46ca295d12d28f80e8059371befb3553f7a6527aea9503d9cc41f3d3cf73",
+      "observation": "도로 양쪽에 승용차와 화물차가 보이고 보행자 전용 공간의 구분은 뚜렷하지 않음",
+      "possible_impact": "차량 사이의 공간으로 보행할 경우 차량과 동선이 겹칠 수 있음",
+      "limitation": "차량의 이동 여부와 통행 순서, 별도 보행 공간의 존재는 사진만으로 확정하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000644.jpg",
+      "source_member": "polygon/MP_SEL_PN000644.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "학교앞_01",
+      "sha256": "7ade868d056797943d2f4f89d99c5f8d23e130cf22e16978c79b341f5ae04739",
+      "observation": "보도 가장자리에 전봇대와 나무가 있고 오른쪽에는 어두운 기둥이 있으며 그 사이 바닥이 이어져 보임",
+      "possible_impact": "기둥들이 보도 일부를 차지하지만 사진에서 통로 전체가 막힌 모습은 확인되지 않음",
+      "limitation": "기둥 사이의 실제 폭과 보도 경계의 단차는 사진만으로 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000648.jpg",
+      "source_member": "polygon/MP_SEL_PN000648.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "주택가_02",
+      "sha256": "b2a254418ed70b42c5996272f8e265bc543d6241d151829276696490cadebe06",
+      "observation": "골목 양쪽에 여러 차량이 놓여 있고 가운데 도로 공간이 이어져 보임",
+      "possible_impact": "보행자가 가운데 공간을 이용할 경우 차량과 동선이 겹칠 수 있음",
+      "limitation": "차량 이동 여부와 실제 통행 폭, 사진 밖 보행 경로는 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000683.jpg",
+      "source_member": "polygon/MP_SEL_PN000683.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "벽옆보도_01",
+      "sha256": "a7fc66b1ada43febfee9ba8d354b18d0cf32cf6763dc6fc5b58ebb0d14e266e8",
+      "observation": "왼쪽 벽과 오른쪽 가로수 및 전봇대 사이로 보도 중앙 통로가 이어져 보임",
+      "possible_impact": "사진에서 중앙 통로를 가로막는 뚜렷한 물체는 확인되지 않음",
+      "limitation": "실제 통로 폭과 바닥의 작은 요철, 먼 구간의 장애물은 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000691.jpg",
+      "source_member": "polygon/MP_SEL_PN000691.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "공원옆상점_01",
+      "sha256": "b54b965068421ecb90cdea7d76d8b1f1aa48a992b4e0e46b3c9a534d3f401c50",
+      "observation": "보도 왼쪽에 나무 지지대와 검은 원형 물체가 있고 오른쪽 상점 앞에는 세 사람과 입간판이 보임",
+      "possible_impact": "물체와 사람이 차지한 공간을 피해 이동해야 해 통행 공간이 줄어들 수 있음",
+      "limitation": "사람들의 이후 움직임과 남은 통로 폭, 원형 물체의 용도는 확인하기 어려움"
+    },
+    {
+      "image_name": "MP_SEL_PN000695.jpg",
+      "source_member": "polygon/MP_SEL_PN000695.jpg",
+      "source_group": "sample_polygon_PN000601_000700",
+      "scene_group": "공원옆상점_01",
+      "sha256": "0a0ff5d32ca0cee7a6f252bccc08cb9e6f6849337fc6a545d640dc1013efebc6",
+      "observation": "가로수 지지대 옆으로 보도 통로가 이어지고 앞쪽 건물 모서리에 검은 차량이 겹쳐 보임",
+      "possible_impact": "앞쪽 차량이 차지한 부분에 접근할 때 보행 동선과 겹칠 수 있음",
+      "limitation": "차량의 이동 상태와 실제 통로 점유 범위, 가려진 보도 상태는 확인하기 어려움"
+    }
+  ]
+}
