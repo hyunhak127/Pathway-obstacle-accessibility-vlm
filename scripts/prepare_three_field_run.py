@@ -81,6 +81,10 @@ print((THREE_RESULT/'학습결과.md').read_text(encoding='utf-8'))
     (output/'Colab_3항목_학습실행셀.txt').write_text(cell,encoding='utf-8')
     nb=nbformat.v4.new_notebook(cells=[nbformat.v4.new_markdown_cell(
         '# 보행 불편 설명 VLM 3개 항목 실험\n\n'
+        '**이번 발표의 현재 실험을 실행하는 시작 노트북입니다.** '
+        '아래 코드는 `scripts/train_vlm.py`를 4B/3항목 옵션으로 호출해 '
+        'LoRA 학습과 학습 전후 사진 설명 생성을 실행합니다. '
+        '제출본의 준비 순서는 `00_먼저읽어주세요.txt`에 정리했습니다.\n\n'
         'Qwen3-VL-4B-Instruct를 고정하고 관찰·가능한 불편·판단 한계를 학습합니다. '
         '학습 50장과 별도 원본 그룹 평가 10장을 사용합니다. '
         '이 노트북은 기존 Colab의 Python 3.14 GPU 환경을 재사용합니다.\n\n'
