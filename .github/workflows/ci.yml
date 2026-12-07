@@ -38,5 +38,7 @@ jobs:
         run: python tests/test_three_field_task.py
       - name: Check Colab failure logging
         run: python tests/test_colab_runner.py
+      - name: Check standalone submission notebook
+        run: python tests/test_submission_notebook.py
       - name: Check patch whitespace
         run: git show --format= --check HEAD
